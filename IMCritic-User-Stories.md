@@ -1,6 +1,6 @@
 ## Movies
 ### Create Movies
- * As a registered user, I want to be able to add new movies to the platform.
+* As a registered user, I want to be able to add new movies to the platform.
 
 ### Viewing Movies
 As a user, I want to be able to see a list of all available movies on the platform.
