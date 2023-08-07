@@ -75,7 +75,7 @@ Deleting Movies
 
 ### Updating My Reviews and Ratings
 * As a registered user, I want to be able to edit my own reviews and ratings for movies I've watched.
- * When I'm viewing my own review on a movie's details (/movies/:id) page, I should see an Edit button that allows me to make changes.
+ * When I'm viewing my own review on a movie's details (`/movies/:id`) page, I should see an Edit button that allows me to make changes.
   * So I can fix any errors in my reviews or update it if I change my mind down the line. 
 
 ### Deleting My Reviews and Ratings
