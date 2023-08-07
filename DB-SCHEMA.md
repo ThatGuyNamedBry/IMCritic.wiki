@@ -34,8 +34,22 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| name        | integer   | not null, foreign key     |
+| name        | integer   | not null                  |
 | img_url     | string    | not null                  |
+
+## `watchlists`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| name        | integer   | not null, foreign key     |
+
+## `movie_watchlist`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| watchlist_id| integer   | not null, foreign key     |
+| movie_id    | integer   | not null, foreign key     |
 
 # Bonus
 ## `favorites`
@@ -44,3 +58,4 @@
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
 | movie_id    | integer   | not null, foreign key     |
+
