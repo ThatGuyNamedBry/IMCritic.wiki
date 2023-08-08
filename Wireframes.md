@@ -22,7 +22,7 @@
 ![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b91b08e5-9f24-47d6-a7a1-a808084e5c5c)
 
 # Dropdown menu 
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/a99941d5-8b8e-41cd-aa8c-ebe07432310a)
+![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/159613b8-3c7d-4434-bc97-2e62674290dd)
 
 
 
