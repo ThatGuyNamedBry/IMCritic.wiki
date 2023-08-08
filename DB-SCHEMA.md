@@ -18,6 +18,7 @@
 | release_year| integer   | not null                  |
 | genre       | string    | not null                  |
 | director    | string    | not null                  |
+| writer      | string    | not null                  |
 | description | text      | not null                  |
 | trailer     | string    |                           |
 
