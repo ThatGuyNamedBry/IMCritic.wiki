@@ -15,10 +15,10 @@
 # Home feed
 ![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b90393f4-9df2-4c57-b652-d0e51da45169)
 
-#Albums 
+# Albums 
 ![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/4c3882a6-640f-4501-aaa2-7ca0cab95562)
 
-#Reviews
+# Reviews
 ![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b91b08e5-9f24-47d6-a7a1-a808084e5c5c)
 
 # Dropdown menu 
