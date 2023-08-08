@@ -6,23 +6,28 @@
 
 # Sign Up Page
   
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/8f9476df-1154-466c-ab7b-ad8e8e8d89d7)
+![signup-wireframe](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/40e15f51-7ffc-494c-81c4-2ca84e485b34)
 
 # Login Page
 
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/89e21618-3646-4485-b72f-4e2afb9de49e)
+![Login-wireframe](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/670282f9-2cb8-402b-a3d1-4aaa33f2ba5f)
 
 # Home feed
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b90393f4-9df2-4c57-b652-d0e51da45169)
+
+![homepage-wireframe](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/59a9ba58-cdd0-4a9c-9050-ccda1d1cec29)
+
 
 # Albums 
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/4c3882a6-640f-4501-aaa2-7ca0cab95562)
+
+![album-wireframe2](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/a4310ae2-f053-4865-a899-96dbae997aa3)
 
 # Reviews
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b91b08e5-9f24-47d6-a7a1-a808084e5c5c)
+
+![reviews-wireframe](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/b8049d3e-83fc-4ac1-8cd9-95089ad24a9b)
 
 # Dropdown menu 
-![image](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/159613b8-3c7d-4434-bc97-2e62674290dd)
+
+![dropdown-menu-wireframes2](https://github.com/ThatGuyNamedBry/IMCritic/assets/115834757/2948eeca-185b-49ae-a3d2-2e4d2b1b0dd9)
 
 
 
